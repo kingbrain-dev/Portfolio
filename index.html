@@ -1,47 +1,42 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Acceuil</title>
+        <title data-i18n="page.homeTitle">Acceuil</title>
         <link rel="stylesheet" href="bootstrap.css">
         <link rel="stylesheet" href="bootstrap.min.css">
-        <script src="bootstrap.js"></script>
         <script src="bootstrap.bundle.min.js"></script>
         <script src="jquery.js"></script>
     </head>
-    <body class="bg-success text-light" style="margin: 0px; padding: 0px;">
+    <body class="bg-success text-light" data-page="home" style="margin: 0px; padding: 0px;">
 
         <header style="position: fixed;  left: 0; right: 0; background-color: #002f66; color: white;">    
             <nav class="navbar navbar-expand-lg navbar-dark">
-                <a href="a_propos.html" class="nav-link"><h5 class="navbar-brand">Essozimna René TAKOUGNADI</h5></a>                   
+                <a href="a_propos.html" class="nav-link"><h5 class="navbar-brand">KingBrain</h5></a>
                 <button class="navbar-toggler" float="right" data-bs-toggle="collapse" data-bs-target="#menu">
                     Menu
                     <span class="navbar-toggler-icon"></span>
                 </button>
                     <div class="collapse navbar-collapse" id="menu">
                         <ul class="navbar-nav ms-auto gap-2">
-                            <li class="nav-item"><a href="index.html" class="nav-link d-inline text-white" >Acceuil</a></li>
+                            <li class="nav-item"><a href="index.html" class="nav-link d-inline text-white" data-i18n="nav.home">Acceuil</a></li>
                             <li class="nav-item dropdown">
-                                <a href="a_propos.html" class="nav-link d-inline text-white">A propos de moi</a>
+                                <a href="a_propos.html" class="nav-link d-inline text-white" data-i18n="nav.about">A propos de moi</a>
                                 <a href="#" class="nav-link dropdown-toggle dropdown-toggle-split d-inline" role="button" data-bs-toggle="dropdown"></a>
                                 <ul class="dropdown-menu">
-                                    <li class="dropdown"><a href="#moi" class="dropdown-item">Presentation</a></li>
-                                    <li class="dropdown"><a href="#comp" class="dropdown-item">Compétences</a></li>
-                                    <li class="dropdown"><a href="#parcours" class="dropdown-item">Parcours</a></li>
-                                    <li class="dropdown"><a href="#exppro" class="dropdown-item">Expérience proffessionnelle</a></li>
+                                    <li class="dropdown"><a href="#moi" class="dropdown-item" data-i18n="nav.profile">Presentation</a></li>
+                                    <li class="dropdown"><a href="#comp" class="dropdown-item" data-i18n="nav.skills">Compétences</a></li>
+                                    <li class="dropdown"><a href="#parcours" class="dropdown-item" data-i18n="nav.education">Parcours</a></li>
+                                    <li class="dropdown"><a href="#exppro" class="dropdown-item" data-i18n="nav.experience">Expérience proffessionnelle</a></li>
                                 </ul>                               
                             </li>
-                            <li class="nav-item"><a href="projet.html" class="nav-link d-inline text-white">Mes projets</a></li>
-                            <li class="nav-item"><a href="contact.html" class="nav-link d-inline text-white">Me contacter</a></li>
+                            <li class="nav-item"><a href="projet.html" class="nav-link d-inline text-white" data-i18n="nav.projects">Mes projets</a></li>
+                            <li class="nav-item"><a href="contact.html" class="nav-link d-inline text-white" data-i18n="nav.contact">Me contacter</a></li>
                         </ul>
                     </div>                     
                 </div> 
-                <select style="float: right; border: none;" class="bg-transparent text-light d-block-inline">
-                            
-                    <option class="bg-light text-primary">🌏English(en)</option>
-                    <option class="bg-light text-primary">🌏Français(fr)</option>
-                </select>            
+                <button type="button" id="language-switch" class="btn btn-outline-light btn-sm ms-lg-3 bg-danger" aria-label="Passer à l’anglais" data-i18n-aria-label="nav.switchToFrench">Français</button>
             </nav>                             
         </header>
 
@@ -52,20 +47,20 @@
             <div class="row">
                 <div class="col-md-6 h5">
                     <p>
-                        <span class="h2">Salut Je suis René Takougnadi</span><br><br>
-                        bienvenue dans mon univers, où créativité, technologie et passion se rencontrent
-                        Ici, je partage mes projets, mes idées et tout ce qui m’inspire<br>
-                        Ce que vous trouverez ici:
+                        <span class="h2" data-i18n="home.greeting">Salut Je suis René Takougnadi</span><br><br>
+                        <span data-i18n="home.intro">bienvenue dans mon univers, où créativité, technologie et passion se rencontrent
+                        Ici, je partage mes projets, mes idées et tout ce qui m’inspire</span><br>
+                        <span data-i18n="home.listTitle">Ce que vous trouverez ici:</span>
                         <ul>
-                            <li>Des projets innovants et mes réalisations favorites</li>
-                            <li>Des collaborations et opportunités pour créer ensemble.</li>
+                            <li data-i18n="home.item1">Des projets innovants et mes réalisations favorites</li>
+                            <li data-i18n="home.item2">Des collaborations et opportunités pour créer ensemble.</li>
                         </ul>
                         <p>
-                            Je crois que chaque idée mérite d’être explorée et chaque projet mérite de briller. 
-                            Parcourez le site, découvrez mon travail et, si quelque chose vous inspire, prenons contact !
+                            <span data-i18n="home.closing">Je crois que chaque idée mérite d’être explorée et chaque projet mérite de briller.
+                            Parcourez le site, découvrez mon travail et, si quelque chose vous inspire, prenons contact !</span>
                         </p>
                         <button class="btn btn-outline-success">
-                            <a href="a_propos.html">En savoir plus sur moi</a> |
+                            <a href="a_propos.html" data-i18n="home.aboutButton">En savoir plus sur moi</a> |
                         </button>
                         <a href="https://www.linkedin.com/in/essozimna-ren%C3%A9-takougnadi-261303391/?lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3BmwNUNf1jSlqGLLyle1q9UQ%3D%3D" target="_blank">
                             <img class="rounded" src="images/linkdin.jpg" alt="linkdin" width="30px">
@@ -73,44 +68,43 @@
                     </p>
                 </div>
                 <div class="col-md-6 text-center">             
-                    <img style="float: right;" class="img-fluid img-thumbnail rounded" width="420px" src="images/photo3.jpg">       
+                    <img style="float: right;" class="img-fluid img-thumbnail rounded" width="420px" src="images/maphoto.jpeg" alt="Portrait of René Takougnadi" data-i18n-alt="home.photoAlt">
                 </div>
             </div>
         </section>
         
-        <footer class="text-center p-3" style="background-color: #002f66; color: white;">
-            <div style="float: left;" class="d-inline">
-                <a href="https://univ-kara.org/">
-                    <img height="40px" src="images/logouk.png" alt="universite de kara">
-                </a>
-                <span class="h5">| KingBrain</span>
-            </div>
-            <div>
-                <div style="float: right;">
-                    <a href="mailto:takougnadie.rene@gmail.com" target="_blank"><img class="rounded" width="30px" src="images/gmail.png" alt="mail"></a>
-                    <a href="https://www.linkedin.com/in/essozimna-ren%C3%A9-takougnadi-261303391/?lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3BmwNUNf1jSlqGLLyle1q9UQ%3D%3D" target="_blank">
-                        <img class="rounded" src="images/linkdin.jpg" alt="linkdin" width="30px">
-                    </a>
-                    <a href="https://web.facebook.com/stories/create/" target="_blank">
-                        <img class="rounded" src="images/facebook.jpg" alt="facebook" width="30px">
-                    </a>
-                    <a href="https://wa.me/22897166139" target="_blank">
-                        <img class="rounded" src="images/whatsapp.jpg" alt="whatsapp" width="30px">
-                    </a>
-                    <a href="https://t.me/Kingbrain2" target="_blank">
-                        <img class="rounded" src="images/telegram.jpg" alt="telegram" width="30px">
-                    </a>
-                    <a href="https://www.youtube.com/@RenéTakougnadi" target="_blank">
-                        <img class="rounded" src="images/youtube.jpg" alt="youtube" width="30px">
-                    </a>
-                    <a href="https://www.tiktok.com/@renetakougnadi" target="_blank">
-                        <img class="rounded" src="images/tiktok.jpg" alt="tiktok" width="30px">
-                    </a>
-
+        <footer class="text-light p-3" style="background-color: #002f66;">
+            <div class="container">
+                <div class="d-flex flex-column flex-md-row align-items-center justify-content-between gap-3">
+                    <span class="h5 mb-0">KingBrain</span>
+                    <div class="d-flex flex-wrap justify-content-center gap-2">
+                        <a class="d-inline-flex" href="mailto:takougnadie.rene@gmail.com" target="_blank">
+                            <img class="rounded" width="30" src="images/gmail.png" alt="mail">
+                        </a>
+                        <a class="d-inline-flex" href="https://www.linkedin.com/in/rené-takougnadi-261303391?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank">
+                            <img class="rounded" src="images/linkdin.jpg" alt="linkdin" width="30">
+                        </a>
+                        <a class="d-inline-flex" href="https://github.com/Takougnadi-rene" target="_blank">
+                            <img class="rounded" src="images/github.png" alt="github" width="30">
+                        </a>
+                        <a class="d-inline-flex" href="https://web.facebook.com/stories/create/" target="_blank">
+                            <img class="rounded" src="images/facebook.jpg" alt="facebook" width="30">
+                        </a>
+                        <a class="d-inline-flex" href="https://wa.me/22897166139" target="_blank">
+                            <img class="rounded" src="images/whatsapp.jpg" alt="whatsapp" width="30">
+                        </a>
+                        <a class="d-inline-flex" href="https://www.instagram.com/kingbrain2.0?xtok=MWJ1aXdnYnU3Nmlydg==" target="_blank">
+                            <img class="rounded" src="images/instagram.png" alt="instagram" width="30">
+                        </a>
+                        <a class="d-inline-flex" href="https://www.tiktok.com/@kingbrain74?_r=1&_t=ZS-9Apa7QqM3SZ" target="_blank">
+                            <img class="rounded" src="images/tiktok.jpg" alt="tiktok" width="30">
+                        </a>
+                    </div>
                 </div>
-            </div>            
-            <br><br><hr>
-            <p class="d-inline">&copy; copyright 2026-rené Takougnadi | KingBrain | takougnadie.rene@gmail.com | mention légal Tout droit reservé</p><br>        
+                <hr class="my-3">
+                <p class="small text-center mb-0" data-i18n="footer.copyright">&copy; copyright 2026-rené Takougnadi | KingBrain | takougnadie.rene@gmail.com | mention légal Tout droit reservé</p>
+            </div>
         </footer>
+        <script src="language.js"></script>
     </body>
 </html>

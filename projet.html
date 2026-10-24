@@ -1,20 +1,19 @@
 <!DOCTYPE html>
-<html lang="fr">
+<html lang="en">
     <head>
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Decouvrir mes Projets</title>
+        <title data-i18n="page.projectsTitle">Decouvrir mes Projets</title>
         <link rel="stylesheet" href="bootstrap.css">
         <link rel="stylesheet" href="bootstrap.min.css">
-        <script src="bootstrap.js"></script>
         <script src="bootstrap.bundle.min.js"></script>
         <script src="jquery.js"></script>
     </head>
 
-    <body class="bg-success">
+    <body class="bg-success" data-page="projects">
         <header style="position: fixed;  left: 0; right: 0; background-color: #002f66; color: white; z-index: 1000;">    
             <nav class="navbar navbar-expand-lg navbar-dark">
-                <a href="a_propos.html" class="nav-link"><h5 class="navbar-brand">Essozimna René TAKOUGNADI</h5></a>
+                <a href="a_propos.html" class="nav-link"><h5 class="navbar-brand">KingBrain</h5></a>
                         
                 <button class="navbar-toggler" float="right" data-bs-toggle="collapse" data-bs-target="#menu">
                 Menu
@@ -22,35 +21,31 @@
                 </button>
                     <div class="collapse navbar-collapse" id="menu">
                         <ul class="navbar-nav ms-auto gap-2">
-                            <li class="nav-item"><a href="index.html" class="nav-link d-inline text-white">Acceuil</a></li>
+                            <li class="nav-item"><a href="index.html" class="nav-link d-inline text-white" data-i18n="nav.home">Acceuil</a></li>
                             <li class="nav-item dropdown">
-                                <a href="a_propos.html" class="nav-link d-inline text-white">A propos de moi</a>
+                                <a href="a_propos.html" class="nav-link d-inline text-white" data-i18n="nav.about">A propos de moi</a>
 
                                 <a href="#" class="nav-link dropdown-toggle dropdown-toggle-split d-inline" role="button" data-bs-toggle="dropdown"></a>                                  
                                 <ul class="dropdown-menu">
-                                    <li class="dropdown"><a href="#moi" class="dropdown-item">Presentation</a></li>
-                                    <li class="dropdown"><a href="#comp" class="dropdown-item">Compétences</a></li>
-                                    <li class="dropdown"><a href="#parcours" class="dropdown-item">Parcours</a></li>
-                                    <li class="dropdown"><a href="#exppro" class="dropdown-item">Expérience proffessionnelle</a></li>
+                                    <li class="dropdown"><a href="#moi" class="dropdown-item" data-i18n="nav.profile">Presentation</a></li>
+                                    <li class="dropdown"><a href="#comp" class="dropdown-item" data-i18n="nav.skills">Compétences</a></li>
+                                    <li class="dropdown"><a href="#parcours" class="dropdown-item" data-i18n="nav.education">Parcours</a></li>
+                                    <li class="dropdown"><a href="#exppro" class="dropdown-item" data-i18n="nav.experience">Expérience proffessionnelle</a></li>
                                 </ul>   
                             </li>
-                            <li class="nav-item"><a href="projet.html" class="nav-link d-inline text-white">Mes projets</a></li>
-                            <li class="nav-item"><a href="contact.html" class="nav-link d-inline text-white">Me contacter</a></li>
+                            <li class="nav-item"><a href="projet.html" class="nav-link d-inline text-white" data-i18n="nav.projects">Mes projets</a></li>
+                            <li class="nav-item"><a href="contact.html" class="nav-link d-inline text-white" data-i18n="nav.contact">Me contacter</a></li>
                         </ul>                                               
                     </div>                    
                 </div>
-                <select style="float: right; border: none;" class="bg-transparent text-light d-block-inline">                       
-                    <option class="bg-light text-primary">🌏English(en)</option>
-                    <option class="bg-light text-primary">🌏Français(fr)</option>
-                </select>   
-                <div width="100%" height="100px" class="bg-light"></div>           
+                <button type="button" id="language-switch" class="btn btn-outline-light btn-sm ms-lg-3 bg-danger" aria-label="Passer à l’anglais" data-i18n-aria-label="nav.switchToFrench">Français</button>
             </nav>                         
         </header><br><br><br>
 
         <div class="container py-4">
             <div class="text-center text-dark bg-light">
-                <h1 class="fw-bold">Mes Projets</h1>
-                <p class="lead">
+                <h1 class="fw-bold" data-i18n="projects.heading">Mes Projets</h1>
+                <p class="lead" data-i18n="projects.subtitle">
                     Voici quelques réalisations que j’ai conçues dans le cadre de mon apprentissage
                 </p>
             </div>
@@ -58,12 +53,12 @@
                 <div class="col-md-6 col-lg-4 my-4 bg-warning">
                     <div class="card h-100 shadow">
                         <div class="card-body d-flex flex-column">
-                            <h5 class="card-title">Site Web Église</h5>
-                            <p class="card-text">
+                            <h5 class="card-title" data-i18n="projects.churchTitle">Site Web Église</h5>
+                            <p class="card-text" data-i18n="projects.churchDescription">
                                 Création d’un site web moderne permettant de présenter les activités,
                                 événements et informations importantes d’une église.
                             </p>
-                            <p class="text-muted mt-auto">📅 Mars 2026</p>
+                            <p class="text-muted mt-auto" data-i18n="projects.march">📅 Mars 2026</p>
                             <div>
                                 <span class="badge bg-primary">HTML</span>
                                 <span class="badge bg-success">CSS</span>
@@ -71,19 +66,19 @@
                             </div>
                         </div>
                         <div class="card-footer bg-white border-0">
-                            <a href="#" class="btn btn-primary w-100">Voir le projet</a>
+                            <a href="#" class="btn btn-primary w-100" data-i18n="projects.view">Voir le projet</a>
                         </div>
                     </div>
                 </div>
                 <div class="col-md-6 col-lg-4 my-4 bg-warning">
                     <div class="card h-100 shadow">    
                         <div class="card-body d-flex flex-column">
-                            <h5 class="card-title">Portfolio Personnel</h5>
-                            <p class="card-text">
+                            <h5 class="card-title" data-i18n="projects.portfolioTitle">Portfolio Personnel</h5>
+                            <p class="card-text" data-i18n="projects.portfolioDescription">
                                 Développement d’un portfolio professionnel pour présenter mes compétences,
                                 mes expériences et mes projets.
                             </p>
-                            <p class="text-muted mt-auto">📅 Février 2026</p>
+                            <p class="text-muted mt-auto" data-i18n="projects.february">📅 Février 2026</p>
                             <div>
                                 <span class="badge bg-primary">HTML</span>
                                 <span class="badge bg-success">Bootstrap</span>
@@ -91,7 +86,7 @@
                             </div>
                         </div>
                         <div class="card-footer bg-white border-0">
-                            <a href="#" class="btn btn-primary w-100">Voir le projet</a>
+                            <a href="#" class="btn btn-primary w-100" data-i18n="projects.view">Voir le projet</a>
                         </div>
                     </div>
                 </div>
@@ -99,13 +94,13 @@
                     <div class="card h-100 shadow">
                         
                         <div class="card-body d-flex flex-column">
-                            <h5 class="card-title">Application To-Do List</h5>
+                            <h5 class="card-title" data-i18n="projects.todoTitle">Application To-Do List</h5>
 
-                            <p class="card-text">
+                            <p class="card-text" data-i18n="projects.todoDescription">
                                 Application web permettant de gérer les tâches quotidiennes avec ajout,
                                 suppression et validation des activités.
                             </p>
-                            <p class="text-muted mt-auto">📅 Avril 2026</p>
+                            <p class="text-muted mt-auto" data-i18n="projects.april">📅 Avril 2026</p>
                             <div>
                                 <span class="badge bg-primary">JavaScript</span>
                                 <span class="badge bg-success">CSS</span>
@@ -113,7 +108,7 @@
                             </div>
                         </div>
                         <div class="card-footer bg-white border-0">
-                            <a href="#" class="btn btn-primary w-100">Voir le projet</a>
+                            <a href="#" class="btn btn-primary w-100" data-i18n="projects.view">Voir le projet</a>
                         </div>
                     </div>
                 </div>
@@ -121,14 +116,14 @@
                     <div class="card h-100 border-warning shadow">
                         <div class="card-body d-flex flex-column">
                             <h5 class="card-title">
-                            Plateforme UK Bus
-                                <span class="badge bg-warning text-dark">En cours</span>
+                            <span data-i18n="projects.busTitle">Plateforme UK Bus</span>
+                                <span class="badge bg-warning text-dark" data-i18n="projects.inProgress">En cours</span>
                             </h5>
-                            <p class="card-text">
+                            <p class="card-text" data-i18n="projects.busDescription">
                                 Développement d’une plateforme d’achat et d'usage de ticket de bus en ligne offrant
                                 aux utilisateurs (etudiants) la facilite d'achat des tickets, ne plus demander des tickets aux arrets.
                             </p>
-                            <p class="text-muted mt-auto">📅 Prévu : Juin 2026</p>
+                            <p class="text-muted mt-auto" data-i18n="projects.june">📅 Prévu : Juin 2026</p>
                             <div>
                                 <span class="badge bg-primary">React</span>
                                 <span class="badge bg-success">Node.js</span>
@@ -141,39 +136,38 @@
         </div>
     <!-- ffooteur-->
 
-        <footer class="text-center p-3" style="background-color: #002f66; color: white;">
-            <div style="float: left;" class="d-inline">
-                <a href="https://univ-kara.org/">
-                    <img height="40px" src="images/logouk.png" alt="universite de kara">
-                </a>
-                <span class="h5">| KingBrain</span>
-            </div>
-            <div>
-                <div style="float: right;">
-                    <a href="mailto:takougnadie.rene@gmail.com" target="_blank"><img class="rounded" width="30px" src="images/gmail.png" alt="mail"></a>
-                    <a href="https://www.linkedin.com/in/essozimna-ren%C3%A9-takougnadi-261303391/?lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3BmwNUNf1jSlqGLLyle1q9UQ%3D%3D" target="_blank">
-                        <img class="rounded" src="images/linkdin.jpg" alt="linkdin" width="30px">
-                    </a>
-                    <a href="https://web.facebook.com/stories/create/" target="_blank">
-                        <img class="rounded" src="images/facebook.jpg" alt="facebook" width="30px">
-                    </a>
-                    <a href="https://wa.me/22897166139" target="_blank">
-                        <img class="rounded" src="images/whatsapp.jpg" alt="whatsapp" width="30px">
-                    </a>
-                    <a href="https://t.me/Kingbrain2" target="_blank">
-                        <img class="rounded" src="images/telegram.jpg" alt="telegram" width="30px">
-                    </a>
-                    <a href="https://www.youtube.com/@RenéTakougnadi" target="_blank">
-                        <img class="rounded" src="images/youtube.jpg" alt="youtube" width="30px">
-                    </a>
-                    <a href="https://www.tiktok.com/@renetakougnadi" target="_blank">
-                        <img class="rounded" src="images/tiktok.jpg" alt="tiktok" width="30px">
-                    </a>
-
+        <footer class="text-light p-3" style="background-color: #002f66;">
+            <div class="container">
+                <div class="d-flex flex-column flex-md-row align-items-center justify-content-between gap-3">
+                    <span class="h5 mb-0">KingBrain</span>
+                    <div class="d-flex flex-wrap justify-content-center gap-2">
+                        <a class="d-inline-flex" href="mailto:takougnadie.rene@gmail.com" target="_blank">
+                            <img class="rounded" width="30" src="images/gmail.png" alt="mail">
+                        </a>
+                        <a class="d-inline-flex" href="https://www.linkedin.com/in/rené-takougnadi-261303391?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank">
+                            <img class="rounded" src="images/linkdin.jpg" alt="linkdin" width="30">
+                        </a>
+                        <a class="d-inline-flex" href="https://github.com/Takougnadi-rene" target="_blank">
+                            <img class="rounded" src="images/github.png" alt="github" width="30">
+                        </a>
+                        <a class="d-inline-flex" href="https://web.facebook.com/stories/create/" target="_blank">
+                            <img class="rounded" src="images/facebook.jpg" alt="facebook" width="30">
+                        </a>
+                        <a class="d-inline-flex" href="https://wa.me/22897166139" target="_blank">
+                            <img class="rounded" src="images/whatsapp.jpg" alt="whatsapp" width="30">
+                        </a>
+                        <a class="d-inline-flex" href="https://www.instagram.com/kingbrain2.0?xtok=MWJ1aXdnYnU3Nmlydg==" target="_blank">
+                            <img class="rounded" src="images/instagram.png" alt="instagram" width="30">
+                        </a>
+                        <a class="d-inline-flex" href="https://www.tiktok.com/@kingbrain74?_r=1&_t=ZS-9Apa7QqM3SZ" target="_blank">
+                            <img class="rounded" src="images/tiktok.jpg" alt="tiktok" width="30">
+                        </a>
+                    </div>
                 </div>
-            </div>            
-            <br><br><hr>
-            <p class="d-inline">&copy; copyright 2026-rené Takougnadi | KingBrain | takougnadie.rene@gmail.com | mention légal Tout droit reservé</p><br>        
+                <hr class="my-3">
+                <p class="small text-center mb-0" data-i18n="footer.copyright">&copy; copyright 2026-rené Takougnadi | KingBrain | takougnadie.rene@gmail.com | mention légal Tout droit reservé</p>
+            </div>
         </footer>
+        <script src="language.js"></script>
     </body>
 </html>
