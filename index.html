@@ -1,110 +1,133 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title data-i18n="page.homeTitle">Acceuil</title>
-        <link rel="stylesheet" href="bootstrap.css">
-        <link rel="stylesheet" href="bootstrap.min.css">
-        <script src="bootstrap.bundle.min.js"></script>
-        <script src="jquery.js"></script>
-    </head>
-    <body class="bg-success text-light" data-page="home" style="margin: 0px; padding: 0px;">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>René Takougnadi, web and mobile developer</title>
+  <meta name="description" content="Portfolio of René Takougnadi (KingBrain), web and mobile developer and audiovisual technician in Kara, Togo.">
+  <meta name="theme-color" content="#0a5a43">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="home">
+  <a class="skip" href="#contenu">Skip to content</a>
 
-        <header style="position: fixed;  left: 0; right: 0; background-color: #002f66; color: white;">    
-            <nav class="navbar navbar-expand-lg navbar-dark">
-                <a href="a_propos.html" class="nav-link"><h5 class="navbar-brand">KingBrain</h5></a>
-                <button class="navbar-toggler" float="right" data-bs-toggle="collapse" data-bs-target="#menu">
-                    Menu
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-                    <div class="collapse navbar-collapse" id="menu">
-                        <ul class="navbar-nav ms-auto gap-2">
-                            <li class="nav-item"><a href="index.html" class="nav-link d-inline text-white" data-i18n="nav.home">Acceuil</a></li>
-                            <li class="nav-item dropdown">
-                                <a href="a_propos.html" class="nav-link d-inline text-white" data-i18n="nav.about">A propos de moi</a>
-                                <a href="#" class="nav-link dropdown-toggle dropdown-toggle-split d-inline" role="button" data-bs-toggle="dropdown"></a>
-                                <ul class="dropdown-menu">
-                                    <li class="dropdown"><a href="#moi" class="dropdown-item" data-i18n="nav.profile">Presentation</a></li>
-                                    <li class="dropdown"><a href="#comp" class="dropdown-item" data-i18n="nav.skills">Compétences</a></li>
-                                    <li class="dropdown"><a href="#parcours" class="dropdown-item" data-i18n="nav.education">Parcours</a></li>
-                                    <li class="dropdown"><a href="#exppro" class="dropdown-item" data-i18n="nav.experience">Expérience proffessionnelle</a></li>
-                                </ul>                               
-                            </li>
-                            <li class="nav-item"><a href="projet.html" class="nav-link d-inline text-white" data-i18n="nav.projects">Mes projets</a></li>
-                            <li class="nav-item"><a href="contact.html" class="nav-link d-inline text-white" data-i18n="nav.contact">Me contacter</a></li>
-                        </ul>
-                    </div>                     
-                </div> 
-                <button type="button" id="language-switch" class="btn btn-outline-light btn-sm ms-lg-3 bg-danger" aria-label="Passer à l’anglais" data-i18n-aria-label="nav.switchToFrench">Français</button>
-            </nav>                             
-        </header>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">René Takougnadi</a>
+      <nav aria-label="Main navigation">
+        <ul>
+        <li><a href="index.html" aria-current="page">Home</a></li>
+        <li><a href="a_propos.html">About</a></li>
+        <li><a href="projet.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
-        <!--Contenu-->
-        <br><br><br><br>
+  <main id="contenu">
 
-        <section class="hero container">
-            <div class="row">
-                <div class="col-md-6 h5">
-                    <p>
-                        <span class="h2" data-i18n="home.greeting">Salut Je suis René Takougnadi</span><br><br>
-                        <span data-i18n="home.intro">bienvenue dans mon univers, où créativité, technologie et passion se rencontrent
-                        Ici, je partage mes projets, mes idées et tout ce qui m’inspire</span><br>
-                        <span data-i18n="home.listTitle">Ce que vous trouverez ici:</span>
-                        <ul>
-                            <li data-i18n="home.item1">Des projets innovants et mes réalisations favorites</li>
-                            <li data-i18n="home.item2">Des collaborations et opportunités pour créer ensemble.</li>
-                        </ul>
-                        <p>
-                            <span data-i18n="home.closing">Je crois que chaque idée mérite d’être explorée et chaque projet mérite de briller.
-                            Parcourez le site, découvrez mon travail et, si quelque chose vous inspire, prenons contact !</span>
-                        </p>
-                        <button class="btn btn-outline-success">
-                            <a href="a_propos.html" data-i18n="home.aboutButton">En savoir plus sur moi</a> |
-                        </button>
-                        <a href="https://www.linkedin.com/in/essozimna-ren%C3%A9-takougnadi-261303391/?lipi=urn%3Ali%3Apage%3Ad_flagship3_feed%3BmwNUNf1jSlqGLLyle1q9UQ%3D%3D" target="_blank">
-                            <img class="rounded" src="images/linkdin.jpg" alt="linkdin" width="30px">
-                        </a>
-                    </p>
-                </div>
-                <div class="col-md-6 text-center">             
-                    <img style="float: right;" class="img-fluid img-thumbnail rounded" width="420px" src="images/maphoto.jpeg" alt="Portrait of René Takougnadi" data-i18n-alt="home.photoAlt">
-                </div>
-            </div>
-        </section>
-        
-        <footer class="text-light p-3" style="background-color: #002f66;">
-            <div class="container">
-                <div class="d-flex flex-column flex-md-row align-items-center justify-content-between gap-3">
-                    <span class="h5 mb-0">KingBrain</span>
-                    <div class="d-flex flex-wrap justify-content-center gap-2">
-                        <a class="d-inline-flex" href="mailto:takougnadie.rene@gmail.com" target="_blank">
-                            <img class="rounded" width="30" src="images/gmail.png" alt="mail">
-                        </a>
-                        <a class="d-inline-flex" href="https://www.linkedin.com/in/rené-takougnadi-261303391?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank">
-                            <img class="rounded" src="images/linkdin.jpg" alt="linkdin" width="30">
-                        </a>
-                        <a class="d-inline-flex" href="https://github.com/Takougnadi-rene" target="_blank">
-                            <img class="rounded" src="images/github.png" alt="github" width="30">
-                        </a>
-                        <a class="d-inline-flex" href="https://web.facebook.com/stories/create/" target="_blank">
-                            <img class="rounded" src="images/facebook.jpg" alt="facebook" width="30">
-                        </a>
-                        <a class="d-inline-flex" href="https://wa.me/22897166139" target="_blank">
-                            <img class="rounded" src="images/whatsapp.jpg" alt="whatsapp" width="30">
-                        </a>
-                        <a class="d-inline-flex" href="https://www.instagram.com/kingbrain2.0?xtok=MWJ1aXdnYnU3Nmlydg==" target="_blank">
-                            <img class="rounded" src="images/instagram.png" alt="instagram" width="30">
-                        </a>
-                        <a class="d-inline-flex" href="https://www.tiktok.com/@kingbrain74?_r=1&_t=ZS-9Apa7QqM3SZ" target="_blank">
-                            <img class="rounded" src="images/tiktok.jpg" alt="tiktok" width="30">
-                        </a>
-                    </div>
-                </div>
-                <hr class="my-3">
-                <p class="small text-center mb-0" data-i18n="footer.copyright">&copy; copyright 2026-rené Takougnadi | KingBrain | takougnadie.rene@gmail.com | mention légal Tout droit reservé</p>
-            </div>
-        </footer>
-        <script src="language.js"></script>
-    </body>
+    <section class="hero">
+      <div class="wrap hero-grid">
+        <div class="hero-text">
+          <h1>I run the control room.
+I also code the software.</h1>
+          <p>I’m René Takougnadi, also known as KingBrain. I study software engineering at African Leadership University, and I handle sound, video and live streaming at events.</p>
+          <div class="actions">
+            <a class="btn btn-jaune" href="projet.html">See my projects</a>
+            <a class="btn btn-ligne" href="contact.html">Contact me</a>
+          </div>
+        </div>
+
+        <div class="regie" role="group" aria-label="Control room: choose the picture on air">
+          <div class="programme" aria-live="polite">
+            <figure class="shot on" data-source="rene">
+              <img src="images/maphoto.jpeg" width="669" height="705" alt="Portrait of René Takougnadi wearing headphones">
+              <figcaption class="synthe"><strong>René Takougnadi</strong><span>Web and mobile developer in Kara</span></figcaption>
+            </figure>
+            <figure class="shot" data-source="cady">
+              <img src="images/cady-stream-regie.webp" width="2000" height="1175" alt="Control room screen of the Cady Stream software">
+              <figcaption class="synthe"><strong>Cady Stream</strong><span>My live production software</span></figcaption>
+            </figure>
+            <figure class="shot" data-source="av">
+              <img src="images/regie-evenement.jpg" width="1600" height="1067" alt="René at the control desk during a night event, behind a computer and a mixing console">
+              <figcaption class="synthe"><strong>Audiovisual technician</strong><span>Sound, live streaming and photography</span></figcaption>
+            </figure>
+            <figure class="shot" data-source="moov">
+              <img src="images/moov-money-2026.jpg" width="720" height="632" alt="René and three Moov Money teammates in orange T-shirts">
+              <figcaption class="synthe"><strong>Moov Africa Togo</strong><span>Moov Money brand ambassador</span></figcaption>
+            </figure>
+          </div>
+          <div class="sources">
+            <button type="button" class="source" data-source="rene" aria-pressed="true"><img src="images/maphoto.jpeg" alt="" width="669" height="705"><span>René</span></button>
+            <button type="button" class="source" data-source="cady" aria-pressed="false"><img src="images/cady-stream-mixage.webp" alt="" width="640" height="400"><span>Cady Stream</span></button>
+            <button type="button" class="source" data-source="av" aria-pressed="false"><img src="images/regie-evenement.jpg" alt="" width="1600" height="1067"><span>Events</span></button>
+            <button type="button" class="source" data-source="moov" aria-pressed="false"><img src="images/moov-money-2026.jpg" alt="" width="720" height="632"><span>Moov Africa</span></button>
+          </div>
+          <div class="commandes">
+            <fieldset class="transition">
+              <legend>Transition</legend>
+              <label><input type="radio" name="transition" value="cut"><span>Cut</span></label><label><input type="radio" name="transition" value="fade"><span>Fade</span></label><label><input type="radio" name="transition" value="wipe" checked><span>Wipe</span></label>
+            </fieldset>
+            <a class="goto" data-source="rene" href="a_propos.html">See my profile</a>
+            <a class="goto" data-source="cady" href="projet.html#cady-stream" hidden>See Cady Stream</a>
+            <a class="goto" data-source="av" href="a_propos.html#audiovisuel" hidden>See this experience</a>
+            <a class="goto" data-source="moov" href="a_propos.html#experience" hidden>See this experience</a>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <section class="section">
+      <div class="wrap">
+        <div class="duo">
+          <h2>Cady Stream turns phones into live cameras</h2>
+          <div>
+            <p>Professional cameras are expensive, but almost everyone owns a smartphone. I’m building desktop software and a mobile app so churches, weddings and small events can go live with what they already have.</p>
+            <a class="lien" href="projet.html#cady-stream">Discover Cady Stream</a>
+          </div>
+        </div>
+        <img class="plein" src="images/cady-stream-regie.webp" width="2000" height="1175" loading="lazy" alt="The Cady Stream control room: program, preview, sources, audio mixer and transitions">
+      </div>
+    </section>
+
+    <section class="section section-claire">
+      <div class="wrap">
+        <h2>In the field</h2>
+        <ul class="parcours">
+          <li><span class="date">July 2026</span><strong>Moov Money brand ambassador</strong><span>Moov Africa Togo</span></li>
+          <li><span class="date">July 2025</span><strong>SIM card seller</strong><span>Moov Africa Togo</span></li>
+          <li><span class="date">Events</span><strong>Audiovisual technician</strong><span>Sound, live streaming, photo, editing</span></li>
+        </ul>
+        <a class="lien" href="a_propos.html#experience">Read my background</a>
+      </div>
+    </section>
+
+    <section class="appel">
+      <div class="wrap">
+        <h2>A website to build, an event to stream?</h2>
+        <a class="btn btn-encre" href="contact.html">Write to me</a>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <a class="footer-mail" href="mailto:takougnadie.rene@gmail.com">takougnadie.rene@gmail.com</a>
+      <ul class="links">
+        <li><a href="https://www.linkedin.com/in/ren%C3%A9-takougnadi-261303391" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="https://github.com/kingbrain-dev" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://wa.me/22897166139" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+        <li><a href="https://www.instagram.com/kingbrain2.0" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+        <li><a href="https://www.tiktok.com/@kingbrain74" target="_blank" rel="noopener noreferrer">TikTok</a></li>
+      </ul>
+      <p>© 2026 René Takougnadi, Kara, Togo. All rights reserved.</p>
+    </div>
+  </footer>
+  <script src="regie.js"></script>
+</body>
 </html>

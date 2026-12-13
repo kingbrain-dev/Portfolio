@@ -1,113 +1,93 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title data-i18n="page.contactTitle">Me contacter</title>
-        <link rel="stylesheet" href="bootstrap.css">
-        <link rel="stylesheet" href="bootstrap.min.css">
-        <script src="bootstrap.bundle.min.js"></script>
-        <script src="jquery.js"></script>
-    </head>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Contact René Takougnadi</title>
+  <meta name="description" content="Contact René Takougnadi by email, WhatsApp or form.">
+  <meta name="theme-color" content="#0a5a43">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="contact">
+  <a class="skip" href="#contenu">Skip to content</a>
 
-    <body class="bg-success text-light" data-page="contact">
-        <header style="position: fixed;  left: 0; right: 0; background-color: #002f66; color: white; z-index: 1000;">    
-            <nav class="navbar navbar-expand-lg navbar-dark">
-                <a href="a_propos.html" class="nav-link"><h5 class="navbar-brand">KingBrain</h5></a>
-                <button class="navbar-toggler" float="right" data-bs-toggle="collapse" data-bs-target="#menu">
-                    Menu
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-                <div class="collapse navbar-collapse" id="menu">
-                    <ul class="navbar-nav ms-auto gap-2">
-                        <li class="nav-item"><a href="index.html" class="nav-link d-inline text-white" data-i18n="nav.home">Acceuil</a></li>
-                        <li class="nav-item dropdown">
-                            <a href="a_propos.html" class="nav-link d-inline text-white" data-i18n="nav.about">A propos de moi</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">René Takougnadi</a>
+      <nav aria-label="Main navigation">
+        <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="a_propos.html">About</a></li>
+        <li><a href="projet.html">Projects</a></li>
+        <li><a href="contact.html" aria-current="page">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
-                            <a href="#" class="nav-link dropdown-toggle dropdown-toggle-split d-inline" role="button" data-bs-toggle="dropdown"></a>                                                               
-                            <ul class="dropdown-menu">
-                                <li class="dropdown"><a href="#moi" class="dropdown-item" data-i18n="nav.profile">Presentation</a></li>
-                                <li class="dropdown"><a href="#comp" class="dropdown-item" data-i18n="nav.skills">Compétences</a></li>
-                                <li class="dropdown"><a href="#parcours" class="dropdown-item" data-i18n="nav.education">Parcours</a></li>
-                                <li class="dropdown"><a href="#exppro" class="dropdown-item" data-i18n="nav.experience">Expérience proffessionnelle</a></li>
-                            </ul>     
-                        </li>
-                        <li class="nav-item"><a href="projet.html" class="nav-link d-inline text-white" data-i18n="nav.projects">Mes projets</a></li>
-                        <li class="nav-item"><a href="contact.html" class="nav-link d-inline text-white" data-i18n="nav.contact">Me contacter</a></li>
-                    </ul>                           
-                </div>                  
-                </div>
-                    <button type="button" id="language-switch" class="btn btn-outline-light btn-sm ms-lg-3 bg-danger" aria-label="Passer à l’anglais" data-i18n-aria-label="nav.switchToFrench">Français</button>
-            </nav>                                  
-        </header>
+  <main id="contenu">
 
-        <section class="hero container py-5">
-            <div class="row">
-                <div class="col-md-6 my-4 py-4">
-                    <p data-i18n="contact.intro">Pour tout besoin de collaboration d'assistance et quoi que ce soit, n'hesiter pas a me joindre aux addresses suivantes</p>
-                    <div class="d-flex flex-wrap gap-2">
-                        <a class="d-inline-flex" href="https://web.facebook.com/stories/create/" target="_blank" rel="noopener noreferrer"><img class="rounded" width="30" src="images/facebook.jpg" alt="Facebook"></a>
-                        <a class="d-inline-flex" href="https://www.linkedin.com/in/rené-takougnadi-261303391?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank" rel="noopener noreferrer"><img class="rounded" width="30" src="images/linkdin.jpg" alt="LinkedIn"></a>
-                        <a class="d-inline-flex" href="mailto:takougnadie.rene@gmail.com"><img class="rounded" width="30" src="images/gmail.png" alt="Email"></a>
-                    </div>
-                </div>
-            
-                <div class="col-md-6 justify-content-center mx-auto card shadow bg-warning">
-                    <p class="h4 py-4 mx-4 text-center" data-i18n="contact.formIntro">Vous pouvez aussi nous envoyer directement un mail via ce formulaire.</p>
+    <section class="entete contact">
+      <div class="wrap contact-grid">
+        <div>
+          <h1>Let’s talk about your project</h1>
+          <p class="chapo">A website, an app, an event that needs sound or streaming: write to me and I’ll answer you directly.</p>
+          <dl class="canaux">
+            <div><dt>Email</dt><dd><a href="mailto:takougnadie.rene@gmail.com">takougnadie.rene@gmail.com</a></dd></div>
+            <div><dt>WhatsApp</dt><dd><a href="https://wa.me/22897166139" target="_blank" rel="noopener noreferrer">+228 97 16 61 39</a></dd></div>
+            <div><dt>LinkedIn</dt><dd><a href="https://www.linkedin.com/in/ren%C3%A9-takougnadi-261303391" target="_blank" rel="noopener noreferrer">René Takougnadi</a></dd></div>
+            <div><dt>GitHub</dt><dd><a href="https://github.com/kingbrain-dev" target="_blank" rel="noopener noreferrer">kingbrain-dev</a></dd></div>
+            <div><dt>Instagram</dt><dd><a href="https://www.instagram.com/kingbrain2.0" target="_blank" rel="noopener noreferrer">kingbrain2.0</a></dd></div>
+            <div><dt>TikTok</dt><dd><a href="https://www.tiktok.com/@kingbrain74" target="_blank" rel="noopener noreferrer">@kingbrain74</a></dd></div>
+          </dl>
+        </div>
+        <form id="contact-form" action="https://formsubmit.co/takougnadie.rene@gmail.com" method="POST">
+          <h2>Send a message</h2>
+          <input type="hidden" name="_subject" value="New message from the portfolio contact form">
+          <input type="hidden" name="_template" value="table">
+          <div class="champ"><label for="name">Name</label><input id="name" type="text" name="name" autocomplete="name" required minlength="2"></div>
+          <div class="champ"><label for="email">Email</label><input id="email" type="email" name="email" autocomplete="email" required></div>
+          <div class="champ"><label for="subject">Subject</label>
+            <select id="subject" name="subject" required>
+              <option value="" disabled selected>Choose a subject</option>
+              <option value="service">Service request</option>
+              <option value="collaboration">Collaboration</option>
+              <option value="feedback">Feedback</option>
+              <option value="proposal">Proposal</option>
+              <option value="other">Other</option>
+            </select></div>
+          <div class="champ" id="other-field"><label for="other">Specify the subject</label><input id="other" type="text" name="otherDetails"></div>
+          <div class="champ"><label for="message">Message</label><textarea id="message" name="message" required minlength="10" rows="6"></textarea></div>
+          <button class="btn btn-jaune" type="submit">Send message</button>
+        </form>
+      </div>
+    </section>
+    <script>
+      // The "Specify" field only shows when the subject is "Other".
+      const subject = document.querySelector("#subject");
+      const otherField = document.querySelector("#other-field");
+      const toggleOther = () => { otherField.hidden = subject.value !== "other"; };
+      subject.addEventListener("change", toggleOther);
+      toggleOther();
+    </script>
+  </main>
 
-                    <form class="text-center m-4 p-4 bg-primary" id="contact-form" action="https://formsubmit.co/takougnadie.rene@gmail.com" method="POST">
-                        <fieldset>
-                            <legend class="text-light" data-i18n="contact.formTitle">Envoyer un mail</legend>
-                            <input type="hidden" name="_subject" value="New message from the portfolio contact form">
-                            <input type="hidden" name="_template" value="table">
-                            <input class="form-control" type="text" name="name" autocomplete="name" required minlength="2" placeholder="Nom" data-i18n-placeholder="contact.name"><br>
-                            <input class="form-control" type="email" name="email" autocomplete="email" required placeholder="Email" data-i18n-placeholder="contact.email"><br>
-                            <select class="form-control" name="subject" required>
-                                <option value="" disabled selected data-i18n="contact.subject">Objet</option>
-                                <option value="service" data-i18n="contact.service">Demande de service</option>
-                                <option value="collaboration" data-i18n="contact.collaboration">Collaboration</option>
-                                <option value="feedback" data-i18n="contact.feedback">Remarque</option>
-                                <option value="proposal" data-i18n="contact.proposal">Proposition</option>
-                                <option value="other" data-i18n="contact.other">Autres</option>
-                            </select><br>
-                            <input class="form-control" type="text" name="otherDetails" placeholder="Veuillez svp indiquer si autre." data-i18n-placeholder="contact.otherHint"><br>
-                            <textarea class="form-control" name="message" required minlength="10" placeholder="Message" style="height: 150px;" data-i18n-placeholder="contact.message"></textarea><br>
-                            <input class="form-control btn btn-outline-success bg-success text-light" type="submit" value="Envoyer" data-i18n-value="contact.send">
-                        </fieldset>
-                    </form>
-                </div>
-            </div>
-        </section>
-
-        <footer class="text-light p-3" style="background-color: #002f66;">
-            <div class="container">
-                <div class="d-flex flex-column flex-md-row align-items-center justify-content-between gap-3">
-                    <span class="h5 mb-0">KingBrain</span>
-                    <div class="d-flex flex-wrap justify-content-center gap-2">
-                        <a class="d-inline-flex" href="mailto:takougnadie.rene@gmail.com" target="_blank">
-                            <img class="rounded" width="30" src="images/gmail.png" alt="mail">
-                        </a>
-                        <a class="d-inline-flex" href="https://www.linkedin.com/in/rené-takougnadi-261303391?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank">
-                            <img class="rounded" src="images/linkdin.jpg" alt="linkdin" width="30">
-                        </a>
-                        <a class="d-inline-flex" href="https://github.com/Takougnadi-rene" target="_blank">
-                            <img class="rounded" src="images/github.png" alt="github" width="30">
-                        </a>
-                        <a class="d-inline-flex" href="https://web.facebook.com/stories/create/" target="_blank">
-                            <img class="rounded" src="images/facebook.jpg" alt="facebook" width="30">
-                        </a>
-                        <a class="d-inline-flex" href="https://www.instagram.com/kingbrain2.0?xtok=MWJ1aXdnYnU3Nmlydg==" target="_blank">
-                            <img class="rounded" src="images/instagram.png" alt="instagram" width="30">
-                        </a>
-                        <a class="d-inline-flex" href="https://www.tiktok.com/@kingbrain74?_r=1&_t=ZS-9Apa7QqM3SZ" target="_blank">
-                            <img class="rounded" src="images/tiktok.jpg" alt="tiktok" width="30">
-                        </a>
-                    </div>
-                </div>
-                <hr class="my-3">
-                <p class="small text-center mb-0" data-i18n="footer.copyright">&copy; copyright 2026-rené Takougnadi | KingBrain | takougnadie.rene@gmail.com | mention légal Tout droit reservé</p>
-            </div>
-        </footer>
-        <script src="language.js"></script>
-    </body>
+  <footer class="site-footer">
+    <div class="wrap">
+      <a class="footer-mail" href="mailto:takougnadie.rene@gmail.com">takougnadie.rene@gmail.com</a>
+      <ul class="links">
+        <li><a href="https://www.linkedin.com/in/ren%C3%A9-takougnadi-261303391" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="https://github.com/kingbrain-dev" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://wa.me/22897166139" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+        <li><a href="https://www.instagram.com/kingbrain2.0" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+        <li><a href="https://www.tiktok.com/@kingbrain74" target="_blank" rel="noopener noreferrer">TikTok</a></li>
+      </ul>
+      <p>© 2026 René Takougnadi, Kara, Togo. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
 </html>

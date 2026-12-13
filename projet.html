@@ -1,173 +1,111 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title data-i18n="page.projectsTitle">Decouvrir mes Projets</title>
-        <link rel="stylesheet" href="bootstrap.css">
-        <link rel="stylesheet" href="bootstrap.min.css">
-        <script src="bootstrap.bundle.min.js"></script>
-        <script src="jquery.js"></script>
-    </head>
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Projects by René Takougnadi</title>
+  <meta name="description" content="Cady Stream, live production software, and other projects by René Takougnadi.">
+  <meta name="theme-color" content="#0a5a43">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="projects">
+  <a class="skip" href="#contenu">Skip to content</a>
 
-    <body class="bg-success" data-page="projects">
-        <header style="position: fixed;  left: 0; right: 0; background-color: #002f66; color: white; z-index: 1000;">    
-            <nav class="navbar navbar-expand-lg navbar-dark">
-                <a href="a_propos.html" class="nav-link"><h5 class="navbar-brand">KingBrain</h5></a>
-                        
-                <button class="navbar-toggler" float="right" data-bs-toggle="collapse" data-bs-target="#menu">
-                Menu
-                    <span class="navbar-toggler-icon"></span>
-                </button>
-                    <div class="collapse navbar-collapse" id="menu">
-                        <ul class="navbar-nav ms-auto gap-2">
-                            <li class="nav-item"><a href="index.html" class="nav-link d-inline text-white" data-i18n="nav.home">Acceuil</a></li>
-                            <li class="nav-item dropdown">
-                                <a href="a_propos.html" class="nav-link d-inline text-white" data-i18n="nav.about">A propos de moi</a>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">René Takougnadi</a>
+      <nav aria-label="Main navigation">
+        <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="a_propos.html">About</a></li>
+        <li><a href="projet.html" aria-current="page">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
+    </div>
+  </header>
 
-                                <a href="#" class="nav-link dropdown-toggle dropdown-toggle-split d-inline" role="button" data-bs-toggle="dropdown"></a>                                  
-                                <ul class="dropdown-menu">
-                                    <li class="dropdown"><a href="#moi" class="dropdown-item" data-i18n="nav.profile">Presentation</a></li>
-                                    <li class="dropdown"><a href="#comp" class="dropdown-item" data-i18n="nav.skills">Compétences</a></li>
-                                    <li class="dropdown"><a href="#parcours" class="dropdown-item" data-i18n="nav.education">Parcours</a></li>
-                                    <li class="dropdown"><a href="#exppro" class="dropdown-item" data-i18n="nav.experience">Expérience proffessionnelle</a></li>
-                                </ul>   
-                            </li>
-                            <li class="nav-item"><a href="projet.html" class="nav-link d-inline text-white" data-i18n="nav.projects">Mes projets</a></li>
-                            <li class="nav-item"><a href="contact.html" class="nav-link d-inline text-white" data-i18n="nav.contact">Me contacter</a></li>
-                        </ul>                                               
-                    </div>                    
-                </div>
-                <button type="button" id="language-switch" class="btn btn-outline-light btn-sm ms-lg-3 bg-danger" aria-label="Passer à l’anglais" data-i18n-aria-label="nav.switchToFrench">Français</button>
-            </nav>                         
-        </header><br><br><br>
+  <main id="contenu">
 
-        <div class="container py-4">
-            <div class="text-center text-dark bg-light">
-                <h1 class="fw-bold" data-i18n="projects.heading">Mes Projets</h1>
-                <p class="lead" data-i18n="projects.subtitle">
-                    Voici quelques réalisations que j’ai conçues dans le cadre de mon apprentissage
-                </p>
-            </div>
-            <div class="row g-4">
-                <div class="col-md-6 col-lg-4 my-4 bg-warning">
-                    <div class="card h-100 shadow">
-                        <div class="card-body d-flex flex-column">
-                            <h5 class="card-title" data-i18n="projects.churchTitle">Site Web Église</h5>
-                            <p class="card-text" data-i18n="projects.churchDescription">
-                                Création d’un site web moderne permettant de présenter les activités,
-                                événements et informations importantes d’une église.
-                            </p>
-                            <p class="text-muted mt-auto" data-i18n="projects.march">📅 Mars 2026</p>
-                            <div>
-                                <span class="badge bg-primary">HTML</span>
-                                <span class="badge bg-success">CSS</span>
-                                <span class="badge bg-warning text-dark">Bootstrap</span>
-                            </div>
-                        </div>
-                        <div class="card-footer bg-white border-0">
-                            <a href="#" class="btn btn-primary w-100" data-i18n="projects.view">Voir le projet</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4 my-4 bg-warning">
-                    <div class="card h-100 shadow">    
-                        <div class="card-body d-flex flex-column">
-                            <h5 class="card-title" data-i18n="projects.portfolioTitle">Portfolio Personnel</h5>
-                            <p class="card-text" data-i18n="projects.portfolioDescription">
-                                Développement d’un portfolio professionnel pour présenter mes compétences,
-                                mes expériences et mes projets.
-                            </p>
-                            <p class="text-muted mt-auto" data-i18n="projects.february">📅 Février 2026</p>
-                            <div>
-                                <span class="badge bg-primary">HTML</span>
-                                <span class="badge bg-success">Bootstrap</span>
-                                <span class="badge bg-warning text-dark">JavaScript</span>
-                            </div>
-                        </div>
-                        <div class="card-footer bg-white border-0">
-                            <a href="#" class="btn btn-primary w-100" data-i18n="projects.view">Voir le projet</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4 my-4 bg-warning">
-                    <div class="card h-100 shadow">
-                        
-                        <div class="card-body d-flex flex-column">
-                            <h5 class="card-title" data-i18n="projects.todoTitle">Application To-Do List</h5>
+    <section class="entete entete-projet" id="cady-stream">
+      <div class="wrap">
+        <h1>Cady Stream</h1>
+        <p class="chapo">Live production software where phones are the cameras. The computer receives the pictures, then mixes, streams and records them.</p>
+        <p class="statut"><strong>In development</strong><span>Launch planned for January 2027</span></p>
+        <img class="plein" src="images/cady-stream-regie.webp" width="2000" height="1175" alt="The Cady Stream control room: program, preview, sources, audio mixer and transitions">
+      </div>
+    </section>
 
-                            <p class="card-text" data-i18n="projects.todoDescription">
-                                Application web permettant de gérer les tâches quotidiennes avec ajout,
-                                suppression et validation des activités.
-                            </p>
-                            <p class="text-muted mt-auto" data-i18n="projects.april">📅 Avril 2026</p>
-                            <div>
-                                <span class="badge bg-primary">JavaScript</span>
-                                <span class="badge bg-success">CSS</span>
-                                <span class="badge bg-warning text-dark">HTML</span>
-                            </div>
-                        </div>
-                        <div class="card-footer bg-white border-0">
-                            <a href="#" class="btn btn-primary w-100" data-i18n="projects.view">Voir le projet</a>
-                        </div>
-                    </div>
-                </div>
-                <div class="col-md-6 col-lg-4 my-4 bg-warning">
-                    <div class="card h-100 border-warning shadow">
-                        <div class="card-body d-flex flex-column">
-                            <h5 class="card-title">
-                            <span data-i18n="projects.busTitle">Plateforme UK Bus</span>
-                                <span class="badge bg-warning text-dark" data-i18n="projects.inProgress">En cours</span>
-                            </h5>
-                            <p class="card-text" data-i18n="projects.busDescription">
-                                Développement d’une plateforme d’achat et d'usage de ticket de bus en ligne offrant
-                                aux utilisateurs (etudiants) la facilite d'achat des tickets, ne plus demander des tickets aux arrets.
-                            </p>
-                            <p class="text-muted mt-auto" data-i18n="projects.june">📅 Prévu : Juin 2026</p>
-                            <div>
-                                <span class="badge bg-primary">React</span>
-                                <span class="badge bg-success">Node.js</span>
-                                <span class="badge bg-dark">MongoDB</span>
-                            </div>
-                        </div>         
-                    </div>
-                </div>
-            </div>
+    <section class="section apres-image">
+      <div class="wrap cady">
+        <div>
+          <h2>What the software does</h2>
+          <dl class="fonctions">
+            <div><dt>Several cameras</dt><dd>Phones, webcams and capture cards, all at the same time.</dd></div>
+            <div><dt>Switching shots</dt><dd>Preview, program, cut, fade and wipe.</dd></div>
+            <div><dt>Audio mixing</dt><dd>One channel per source, with compressor and equaliser.</dd></div>
+            <div><dt>Animated titles</dt><dd>Names, verses and announcements over the picture.</dd></div>
+            <div><dt>Streaming and recording</dt><dd>The show goes online while the PC keeps a copy.</dd></div>
+          </dl>
+          <h2>Going live in three steps</h2>
+          <ol class="etapes">
+            <li><strong>Install</strong> <span>Cady Stream on the computer, CadyCam on the phones.</span></li>
+            <li><strong>Scan</strong> <span>The QR code on screen connects each phone.</span></li>
+            <li><strong>Go live</strong> <span>Pick the picture on air with one click.</span></li>
+          </ol>
+          <h2>Technologies</h2>
+          <dl class="techno">
+            <div><dt>Desktop</dt><dd>C++17, Qt 6, FFmpeg, OpenGL, Direct3D 11</dd></div>
+            <div><dt>Phone</dt><dd>Flutter, with native camera capture on Android</dd></div>
+          </dl>
         </div>
-    <!-- ffooteur-->
+        <figure class="video">
+          <video controls preload="none" playsinline poster="images/cady-stream-video-en.jpg" src="videos/cady-stream-en.mp4" width="1080" height="1920"></video>
+          <figcaption>Cady Stream explained in one minute</figcaption>
+        </figure>
+      </div>
+    </section>
 
-        <footer class="text-light p-3" style="background-color: #002f66;">
-            <div class="container">
-                <div class="d-flex flex-column flex-md-row align-items-center justify-content-between gap-3">
-                    <span class="h5 mb-0">KingBrain</span>
-                    <div class="d-flex flex-wrap justify-content-center gap-2">
-                        <a class="d-inline-flex" href="mailto:takougnadie.rene@gmail.com" target="_blank">
-                            <img class="rounded" width="30" src="images/gmail.png" alt="mail">
-                        </a>
-                        <a class="d-inline-flex" href="https://www.linkedin.com/in/rené-takougnadi-261303391?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank">
-                            <img class="rounded" src="images/linkdin.jpg" alt="linkdin" width="30">
-                        </a>
-                        <a class="d-inline-flex" href="https://github.com/Takougnadi-rene" target="_blank">
-                            <img class="rounded" src="images/github.png" alt="github" width="30">
-                        </a>
-                        <a class="d-inline-flex" href="https://web.facebook.com/stories/create/" target="_blank">
-                            <img class="rounded" src="images/facebook.jpg" alt="facebook" width="30">
-                        </a>
-                        <a class="d-inline-flex" href="https://wa.me/22897166139" target="_blank">
-                            <img class="rounded" src="images/whatsapp.jpg" alt="whatsapp" width="30">
-                        </a>
-                        <a class="d-inline-flex" href="https://www.instagram.com/kingbrain2.0?xtok=MWJ1aXdnYnU3Nmlydg==" target="_blank">
-                            <img class="rounded" src="images/instagram.png" alt="instagram" width="30">
-                        </a>
-                        <a class="d-inline-flex" href="https://www.tiktok.com/@kingbrain74?_r=1&_t=ZS-9Apa7QqM3SZ" target="_blank">
-                            <img class="rounded" src="images/tiktok.jpg" alt="tiktok" width="30">
-                        </a>
-                    </div>
-                </div>
-                <hr class="my-3">
-                <p class="small text-center mb-0" data-i18n="footer.copyright">&copy; copyright 2026-rené Takougnadi | KingBrain | takougnadie.rene@gmail.com | mention légal Tout droit reservé</p>
-            </div>
-        </footer>
-        <script src="language.js"></script>
-    </body>
+    <section class="section section-claire">
+      <div class="wrap">
+        <h2>Other projects</h2>
+        <article class="projet">
+          <p class="date">March 2026</p>
+          <div>
+            <h3>Church website</h3>
+            <p>A website presenting a church’s activities, events and important information.</p>
+          </div>
+          <p class="outils">HTML, CSS, Bootstrap</p>
+        </article>
+        <article class="projet">
+          <p class="date">February 2026</p>
+          <div>
+            <h3>Personal portfolio</h3>
+            <p>The site you are reading, presenting my skills, experience and projects.</p>
+            <a class="lien" href="https://github.com/kingbrain-dev/Portfolio" target="_blank" rel="noopener noreferrer">See the code on GitHub</a>
+          </div>
+          <p class="outils">HTML, CSS, JavaScript</p>
+        </article>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap">
+      <a class="footer-mail" href="mailto:takougnadie.rene@gmail.com">takougnadie.rene@gmail.com</a>
+      <ul class="links">
+        <li><a href="https://www.linkedin.com/in/ren%C3%A9-takougnadi-261303391" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="https://github.com/kingbrain-dev" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://wa.me/22897166139" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+        <li><a href="https://www.instagram.com/kingbrain2.0" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+        <li><a href="https://www.tiktok.com/@kingbrain74" target="_blank" rel="noopener noreferrer">TikTok</a></li>
+      </ul>
+      <p>© 2026 René Takougnadi, Kara, Togo. All rights reserved.</p>
+    </div>
+  </footer>
+</body>
 </html>

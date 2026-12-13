@@ -1,214 +1,159 @@
 <!DOCTYPE html>
 <html lang="en">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title data-i18n="page.aboutTitle">Me connaitre</title>
-        <link rel="stylesheet" href="bootstrap.css">
-        <link rel="stylesheet" href="bootstrap.min.css">
-        <script src="bootstrap.bundle.min.js"></script>
-        <script src="jquery.js"></script>
-    </head>
-  <body class="bg-success text-light" data-page="about">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>About René Takougnadi</title>
+  <meta name="description" content="Profile, experience, education and skills of René Takougnadi, developer and audiovisual technician in Kara, Togo.">
+  <meta name="theme-color" content="#0a5a43">
+  <link rel="icon" href="images/favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Archivo:wdth,wght@75..125,400..800&display=swap">
+  <link rel="stylesheet" href="style.css">
+</head>
+<body data-page="about">
+  <a class="skip" href="#contenu">Skip to content</a>
 
-    <header style="position: fixed;  left: 0px; right: 0px; background-color: #002f66; color: white; z-index:1000;">    
-              <nav class="navbar navbar-expand-lg navbar-dark">
-                  <a href="a_propos.html" class="nav-link"><h5 class="navbar-brand">KingBrain</h5></a>
-                  <button class="navbar-toggler" float="right" data-bs-toggle="collapse" data-bs-target="#menu">
-                      Menu
-                      <span class="navbar-toggler-icon"></span>
-                  </button>
-                      <div class="collapse navbar-collapse" id="menu">
-                          <ul class="navbar-nav ms-auto gap-2">
-                              <li class="nav-item"><a href="index.html" class="nav-link d-inline text-white" data-i18n="nav.home">Acceuil</a></li>
-                              <li class="nav-item dropdown">
-                                  <a href="a_propos.html" class="nav-link d-inline text-white" data-i18n="nav.about">A propos de moi</a>
-                                  <a href="#" class="nav-link dropdown-toggle dropdown-toggle-split d-inline" role="button" data-bs-toggle="dropdown"></a>                                      
-                                  <ul class="dropdown-menu">
-                                      <li class="dropdown"><a href="#moi" class="dropdown-item" data-i18n="nav.profile">Presentation</a></li>
-                                      <li class="dropdown"><a href="#comp" class="dropdown-item" data-i18n="nav.skills">Compétences</a></li>
-                                      <li class="dropdown"><a href="#parcours" class="dropdown-item" data-i18n="nav.education">Parcours</a></li>
-                                      <li class="dropdown"><a href="#exppro" class="dropdown-item" data-i18n="nav.experience">Expérience proffessionnelle</a></li>
-                                  </ul>  
-                              </li>
-                              <li class="nav-item"><a href="projet.html" class="nav-link d-inline text-white" data-i18n="nav.projects">Mes projets</a></li>
-                              <li class="nav-item"><a href="contact.html" class="nav-link d-inline text-white" data-i18n="nav.contact">Me contacter</a></li>
-                          </ul>                                             
-                      </div>                 
-                  </div>
-                      <button type="button" id="language-switch" class="btn btn-outline-light btn-sm ms-lg-3 bg-danger" aria-label="Passer à l’anglais" data-i18n-aria-label="nav.switchToFrench">Français</button>
-              </nav>                               
-          </header>
-        <br><br>
-  <div class="py-5 text-center bg-light text-dark">
-    <div class="container">
-      <h1 class="display-4" data-i18n="about.heading">À propos de moi</h1>
-      <p class="lead" data-i18n="about.subtitle">Découvrez mes compétences, mes formations et mes centres d’intérêts</p>
+  <header class="site-header">
+    <div class="wrap">
+      <a class="brand" href="index.html">René Takougnadi</a>
+      <nav aria-label="Main navigation">
+        <ul>
+        <li><a href="index.html">Home</a></li>
+        <li><a href="a_propos.html" aria-current="page">About</a></li>
+        <li><a href="projet.html">Projects</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        </ul>
+      </nav>
     </div>
-  </div>
+  </header>
 
-  <section class="container my-5" id="moi">
-    <div class="row align-items-center g-4">
-      <div class="col-md-4 text-center">
+  <main id="contenu">
 
-        <img src="images/photo1.png" class="img-fluid rounded border border-light" alt="Ma Photo" data-i18n-alt="about.photoAlt">
+    <section class="entete" id="moi">
+      <div class="wrap profil">
+        <div>
+          <h1>About me</h1>
+          <p class="chapo">I’m René E. Takougnadi, also known as KingBrain. I’m 18 and I live in Kara, Togo.</p>
+          <p>I’m passionate about digital technology: web development, artificial intelligence, big data and design. Curious and motivated, I enjoy taking on challenges and working on projects that make a difference.</p>
+        </div>
+        <img src="images/maphoto.jpeg" width="669" height="705" alt="Portrait of René Takougnadi wearing headphones">
       </div>
-      <div class="col-md-8">
-        <h2 data-i18n="about.profileTitle">Profil</h2>
-        <p class="lead" data-i18n="about.profileText">
-          Je suis TAKOUGNADI E. René, dit <em>KingBrain</em> j'habite a kara. Age de 18 ans,
-          Je suis passionné par l’apprentissage et le développement de nouvelles compétences dans le domaine du numerique.
-          Je m'intéresse particulièrement au le développement web, la technologie, IA et la big data et le design.
-          Curieux et motivé, j’aime relever des défis et travailler sur des projets qui font la différence.
-        </p>
+    </section>
+
+    <section class="section" id="experience">
+      <div class="wrap">
+        <h2>Work experience</h2>
+        <ol class="postes" reversed>
+          <li>
+            <img src="images/moov-money-2026.jpg" width="720" height="632" loading="lazy" alt="René and three Moov Money teammates in orange T-shirts, standing in front of a car">
+            <div>
+              <p class="date">July 2026</p>
+              <h3>Moov Money brand ambassador</h3>
+              <p>Back at Moov Africa, this time representing Moov Money, the operator’s mobile money service.</p>
+            </div>
+          </li>
+          <li>
+            <img src="images/moov-africa.jpg" width="1164" height="1200" loading="lazy" alt="René wearing a blue Moov Africa vest">
+            <div>
+              <p class="date">July 2025</p>
+              <h3>SIM card seller</h3>
+              <p>Sold and registered SIM cards for Moov Africa during the Evala festival, in Kabye country, in the Kozah area.</p>
+            </div>
+          </li>
+        </ol>
       </div>
-    </div>
-  </section>
+    </section>
 
-  <main class="container my-5">
-    <div class="row g-4">
+    <section class="section section-encre" id="audiovisuel">
+      <div class="wrap av">
+        <figure class="photo">
+          <img src="images/regie-evenement.jpg" width="1600" height="1067" loading="lazy" alt="René at the control desk during a night event, behind a computer and a mixing console">
+          <figcaption class="synthe"><strong>At the control desk</strong><span>Night event</span></figcaption>
+        </figure>
+        <div>
+          <h2>Audiovisual technician</h2>
+          <ul class="simple">
+            <li>Sound system setup and operation</li>
+            <li>Live streaming of events</li>
+            <li>Event photography</li>
+            <li>Video processing and editing</li>
+          </ul>
+        </div>
+      </div>
+    </section>
 
-      <!-- Compétences -->
-      <div class="col-md-4" id="comp">
-        <div class="card bg-warning text-dark h-100">
-          <div class="card-body">
-            <h3 class="card-title text-dark" data-i18n="about.skillsTitle">Compétences</h3>
-            <ul class="list-group list-group-flush mt-3">
-              <li class="list-group-item bg-primary text-white border-0">Python, JavaScript, SQL</li>
-              <li class="list-group-item bg-primary text-white border-0" data-i18n="about.skill1">Certisage cables reseaux</li>
-              <li class="list-group-item bg-primary text-white border-0" data-i18n="about.skill2">Développement web et mobile</li>
-              <li class="list-group-item bg-primary text-white border-0" data-i18n="about.skill3">Gestion du temps</li>
-              <li class="list-group-item bg-primary text-white border-0" data-i18n="about.skill4">Capacité à travailler sous pression</li>
-              <li class="list-group-item bg-primary text-white border-0" data-i18n="about.skill5">Gestion de projets et travail en équipe</li>
-              <li class="list-group-item bg-primary text-white border-0" data-i18n="about.skill6">Résolution de problèmes et adaptabilité</li>
+    <section class="section" id="formation">
+      <div class="wrap">
+        <h2>Education</h2>
+        <ul class="parcours">
+          <li><span class="date">Ongoing</span><strong>Software engineering</strong><span>African Leadership University</span></li>
+          <li><span class="date">2022–2025</span><strong>Baccalaureate, upper secondary school</strong><span>Collège Chaminade, Kara</span></li>
+          <li><span class="date">2018–2022</span><strong>BEPC, lower secondary school</strong><span>Lycée Dongoyo</span></li>
+        </ul>
+      </div>
+    </section>
+
+    <section class="section section-claire" id="competences">
+      <div class="wrap">
+        <h2>Skills and interests</h2>
+        <div class="colonnes">
+          <div>
+            <h3>Technical</h3>
+            <ul class="simple">
+            <li>Python, C++, Java, SQL</li>
+            <li>HTML, CSS, JavaScript</li>
+            <li>Web and mobile development</li>
+            <li>Network cable crimping</li>
+            </ul>
+          </div>
+          <div>
+            <h3>At work</h3>
+            <ul class="simple">
+            <li>Project management and teamwork</li>
+            <li>Time management</li>
+            <li>Working under pressure</li>
+            <li>Problem-solving and adaptability</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Strengths</h3>
+            <ul class="simple">
+            <li>Punctuality</li>
+            <li>Energy</li>
+            <li>Reliability</li>
+            <li>Creativity</li>
+            <li>Respect</li>
+            </ul>
+          </div>
+          <div>
+            <h3>Interests</h3>
+            <ul class="simple">
+            <li>Technology and innovation</li>
+            <li>Community projects</li>
+            <li>Personal development</li>
+            <li>Travel and discovering cultures</li>
+            <li>Sports and creative activities</li>
             </ul>
           </div>
         </div>
       </div>
-
-      <!-- Formations -->
-      <div class="col-md-4" id="parcours">
-        <div class="card bg-warning text-dark h-100">
-          <div class="card-body">
-            <h3 class="card-title" data-i18n="about.educationTitle">Parcours Académique</h3>
-            <ul class="list-group list-group-flush mt-3">
-              <li class="list-group-item bg-primary text-white border-0" data-i18n="about.education1">🗓️En cours: <br>licence proffessionnelle en Devellopement web et mobile
-                <br> Université de Kara  
-              </li>
-              <li class="list-group-item bg-primary text-white border-0" data-i18n="about.education2"> 🗓️2022-2025: <br> second cycle du secondaire, BAC <br> College chaminade kara</li>
-              <li class="list-group-item bg-primary text-white border-0" data-i18n="about.education3">🗓️2018-2022: <br> Premier cycle du secondaire, BEPC <br> Lycee Dongoyo</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-
-      <div class="col-md-4">
-        <div class="card bg-warning text-dark h-100">
-          <div class="card-body">
-            <h3 class="card-title" id="ci" data-i18n="about.interestsTitle">Centres d’intérêt</h3>
-            <ul class="list-group list-group-flush mt-3">
-              <li class="list-group-item bg-primary text-white border-0" data-i18n="about.interest1">Technologie et innovation</li>
-              <li class="list-group-item bg-primary text-white border-0" data-i18n="about.interest2">Projets communautaires</li>
-              <li class="list-group-item bg-primary text-white border-0" data-i18n="about.interest3">Devellopement personnelle</li>
-              <li class="list-group-item bg-primary text-white border-0" data-i18n="about.interest4">Voyages et découverte de nouvelles cultures</li>
-              <li class="list-group-item bg-primary text-white border-0" data-i18n="about.interest5">Sports et activités créatives</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-
-      <div class="col-md-4">
-        <div class="card bg-warning text-dark h-100">
-          <div class="card-body">
-            <h3 class="card-title" data-i18n="about.strengthsTitle">Qualité</h3>
-            <ul class="list-group list-group-flush mt-3">
-              <li class="list-group-item bg-primary text-white border-0" data-i18n="about.strength1">Ponctualité</li>
-              <li class="list-group-item bg-primary text-white border-0" data-i18n="about.strength2">Dynamisme</li>
-              <li class="list-group-item bg-primary text-white border-0" data-i18n="about.strength3">Fiabilité</li>
-              <li class="list-group-item bg-primary text-white border-0" data-i18n="about.strength4">Créativité</li>
-              <li class="list-group-item bg-primary text-white border-0" data-i18n="about.strength5">Respect</li>
-            </ul>
-          </div>
-        </div>
-      </div>
-
-    </div>
+    </section>
   </main>
 
-  <section  id="exppro" class="container my-5">
-    <div class="row align-items-center g-4">
-      <h2 class="text-center" data-i18n="about.experienceTitle">EXPERIENCE PROFFESSIONNELLE</h2>
-      
-      <div class="col-md-8">
-        <h2 data-i18n="about.moovTitle">Agent Moov Africa</h2>
-        <p class="lead" data-i18n="about.moovText">
-          Vente et identification rapide des cate SIM pour la societe de telecommunication moov africa togo
-          pendant la periode des festivite <a href="#">Evala</a> en pays Kabye dans la region de la kozah <br>
-          🗓️Juillet 2025
-        </p>
-      </div>
-      <div class="col-md-4 text-center">
-        <img src="images/photo4.png" class="img-fluid rounded border border-light" alt="Ma Photo dans moov" data-i18n-alt="about.moovAlt">
-        <a href="" data-i18n="about.moovLink">moovafrica</a>
-      </div>
+  <footer class="site-footer">
+    <div class="wrap">
+      <a class="footer-mail" href="mailto:takougnadie.rene@gmail.com">takougnadie.rene@gmail.com</a>
+      <ul class="links">
+        <li><a href="https://www.linkedin.com/in/ren%C3%A9-takougnadi-261303391" target="_blank" rel="noopener noreferrer">LinkedIn</a></li>
+        <li><a href="https://github.com/kingbrain-dev" target="_blank" rel="noopener noreferrer">GitHub</a></li>
+        <li><a href="https://wa.me/22897166139" target="_blank" rel="noopener noreferrer">WhatsApp</a></li>
+        <li><a href="https://www.instagram.com/kingbrain2.0" target="_blank" rel="noopener noreferrer">Instagram</a></li>
+        <li><a href="https://www.tiktok.com/@kingbrain74" target="_blank" rel="noopener noreferrer">TikTok</a></li>
+      </ul>
+      <p>© 2026 René Takougnadi, Kara, Togo. All rights reserved.</p>
     </div>
-  </section>
-
-  <section class="container my-5">
-    <div class="row align-items-center g-4">
-
-      <div class="col-md-4 text-center">
-        <img src="images/photo5.jpg" class="img-fluid rounded border border-light" alt="Ma Photo dans moov" data-i18n-alt="about.avAlt">
-       
-      </div>
-      
-      <div class="col-md-8">
-        <h2 data-i18n="about.avTitle">Technicien audiovisuel</h2>
-        <p class="lead">
-          <ul>
-            <li data-i18n="about.av1">Montagne et gestion de la sonorisation</li>
-            <li data-i18n="about.av2">Live streaming évenementiel</li>
-            <li data-i18n="about.av3">Photoshooting évenementiel</li>
-            <li data-i18n="about.av4">Traitement et montage vidéo</li>
-          </ul>
-        </p>
-      </div>
-      
-    </div>
-  </section>
-
-    <footer class="text-light p-3" style="background-color: #002f66;">
-      <div class="container">
-        <div class="d-flex flex-column flex-md-row align-items-center justify-content-between gap-3">
-          <span class="h5 mb-0">KingBrain</span>
-          <div class="d-flex flex-wrap justify-content-center gap-2">
-            <a class="d-inline-flex" href="mailto:takougnadie.rene@gmail.com" target="_blank">
-              <img class="rounded" width="30" src="images/gmail.png" alt="mail">
-            </a>
-            <a class="d-inline-flex" href="https://www.linkedin.com/in/rené-takougnadi-261303391?utm_source=share_via&utm_content=profile&utm_medium=member_android" target="_blank">
-              <img class="rounded" src="images/linkdin.jpg" alt="linkdin" width="30">
-            </a>
-            <a class="d-inline-flex" href="https://github.com/Takougnadi-rene" target="_blank">
-              <img class="rounded" src="images/github.png" alt="github" width="30">
-            </a>
-            <a class="d-inline-flex" href="https://web.facebook.com/stories/create/" target="_blank">
-              <img class="rounded" src="images/facebook.jpg" alt="facebook" width="30">
-            </a>
-            <a class="d-inline-flex" href="https://wa.me/22897166139" target="_blank">
-              <img class="rounded" src="images/whatsapp.jpg" alt="whatsapp" width="30">
-            </a>
-            <a class="d-inline-flex" href="https://www.instagram.com/kingbrain2.0?xtok=MWJ1aXdnYnU3Nmlydg==" target="_blank">
-              <img class="rounded" src="images/instagram.png" alt="instagram" width="30">
-            </a>
-            <a class="d-inline-flex" href="https://www.tiktok.com/@kingbrain74?_r=1&_t=ZS-9Apa7QqM3SZ" target="_blank">
-              <img class="rounded" src="images/tiktok.jpg" alt="tiktok" width="30">
-            </a>
-          </div>
-        </div>
-        <hr class="my-3">
-        <p class="small text-center mb-0" data-i18n="footer.copyright">&copy; copyright 2026-rené Takougnadi | KingBrain | takougnadie.rene@gmail.com | mention légal Tout droit reservé</p>
-      </div>
-    </footer>
-    <script src="language.js"></script>
-  </body>
+  </footer>
+</body>
 </html>
