@@ -14,7 +14,7 @@
 }
 
 *, *::before, *::after { box-sizing: border-box; }
-html { scroll-behavior: smooth; -webkit-text-size-adjust: 100%; }
+html { scroll-behavior: smooth; scroll-padding-top: 5rem; -webkit-text-size-adjust: 100%; }
 body {
   margin: 0;
   background: var(--papier);
@@ -36,11 +36,11 @@ button, input, select, textarea { font: inherit; color: inherit; }
 :focus-visible { outline: 3px solid var(--jaune); outline-offset: 3px; box-shadow: 0 0 0 3px var(--encre); }
 
 .wrap { width: 100%; max-width: 82rem; margin-inline: auto; padding-inline: var(--marge); }
-.skip { position: absolute; left: 1rem; top: -4rem; z-index: 10; padding: 0.6rem 1rem; background: var(--jaune); color: var(--encre); }
+.skip { position: fixed; left: 1rem; top: -4rem; z-index: 30; padding: 0.6rem 1rem; background: var(--jaune); color: var(--encre); }
 .skip:focus { top: 1rem; }
 
 /* En-tête et pied de page */
-.site-header { background: var(--vert); color: #fff; box-shadow: 0 1px 0 var(--vert); }
+.site-header { position: sticky; top: 0; z-index: 20; background: var(--vert); color: #fff; box-shadow: 0 1px 0 var(--vert); }
 .site-header .wrap { display: flex; align-items: center; gap: 0.5rem 2rem; padding-block: 1.1rem; }
 .brand { font-size: 1.3rem; font-weight: 800; font-stretch: 118%; letter-spacing: -0.02em; text-decoration: none; }
 .site-header nav { margin-left: auto; }
@@ -169,7 +169,7 @@ dt { font-weight: 700; }
 .etapes li::before { content: counter(etape); display: block; margin-bottom: 0.5rem; font-size: 2.5rem; font-weight: 800; font-stretch: 112%; line-height: 1; color: var(--vert); }
 .etapes strong { display: block; font-size: 1.2rem; }
 .etapes span { color: var(--texte); }
-.video { position: sticky; top: 1.5rem; }
+.video { position: sticky; top: 6.5rem; }
 .video video { width: 100%; aspect-ratio: 9 / 16; background: #070a12; border-radius: 6px; }
 .video figcaption { margin-top: 0.75rem; font-size: 0.9375rem; color: var(--texte); }
 .projet { display: grid; grid-template-columns: minmax(0, 3fr) minmax(0, 6fr) minmax(0, 3fr); gap: 0.5rem 2rem; padding-block: 2rem; border-bottom: 1px solid var(--trait); }
@@ -200,7 +200,8 @@ form .btn-jaune:hover { background: var(--encre); color: #fff; }
   .video { position: static; max-width: 20rem; }
 }
 @media (max-width: 44rem) {
-  .site-header .wrap { flex-wrap: wrap; justify-content: space-between; padding-block: 0.8rem 0.4rem; }
+  html { scroll-padding-top: 5.7rem; }
+  .site-header .wrap { flex-wrap: wrap; justify-content: space-between; row-gap: 0; padding-block: 0.6rem 0.25rem; }
   .site-header nav { order: 3; width: 100%; margin: 0; }
   .site-header nav ul { justify-content: space-between; gap: 0.75rem; }
   .parcours li, .projet, .fonctions > div, .techno > div { grid-template-columns: minmax(0, 1fr); }
